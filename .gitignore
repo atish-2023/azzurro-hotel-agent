@@ -1,0 +1,11 @@
+@"
+venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.refact/
+.vscode/
+.idea/
+"@ | Out-File -Encoding utf8 .gitignore
